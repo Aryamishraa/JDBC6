@@ -22,3 +22,19 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Database credentials
+db.properties
+**/db.properties
+
+# Java compiled output
+bin/
+
+# Keep the Connector/J dependency required by this project.
+!JDBCPrograms/Lib/mysql-connector-j-26.10.0.jar
+
+# macOS files
+.DS_Store
+
+# Temporary files
+*.tmp

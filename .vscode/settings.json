@@ -1,0 +1,9 @@
+{
+  "java.project.sourcePaths": [
+    "JDBCPrograms/src"
+  ],
+  "java.project.outputPath": "JDBCPrograms/bin",
+  "java.project.referencedLibraries": [
+    "JDBCPrograms/Lib/**/*.jar"
+  ]
+}
